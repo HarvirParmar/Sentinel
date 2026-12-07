@@ -587,7 +587,11 @@ function App() {
                 <span>Resolved</span>
                 <strong>{stats.resolved}</strong>
               </div>
-            </section>
+                        </section>
+
+            <p className="section-description">
+              Sentinel provides a centralized view of security incidents and their investigation status.
+            </p>
 
             <section className="panel recent-panel">
               <div className="panel-heading">
